@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化传承 - 二十四节气非遗网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="toast"></div>
+<header>
+    <!-- 轮播容器 -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="images/spring.jpg" alt="春日背景">
+            <img src="images/summer.jpg" alt="夏日背景">
+            <img src="images/autumn.jpg" alt="秋日背景">
+            <img src="images/winter.jpg" alt="冬日背景">
+        </div>
+        <!-- 半透明遮罩，让文字更清晰 -->
+        <div class="carousel-overlay"></div>
+    </div>
+
+    <!-- 文字和按钮，叠加在轮播图上 -->
+    <div class="header-content">
+        <h1><i class="fas fa-calendar-alt"></i> 二十四节气非遗文化</h1>
+        <p>世界级非物质文化遗产 · 中国古人的时间智慧</p>
+        <div class="theme-box">
+            <button class="theme-btn" onclick="setTheme('theme-spring')">春日</button>
+            <button class="theme-btn" onclick="setTheme('theme-summer')">夏日</button>
+            <button class="theme-btn" onclick="setTheme('theme-autumn')">秋日</button>
+            <button class="theme-btn" onclick="setTheme('theme-winter')">冬日</button>
+            <button class="theme-btn" onclick="setTheme('theme-dark')">暗夜</button>
+        </div>
+    </div>
+</header>
+<nav>
+    <div class="nav-container">
+        <a href="#" class="nav-logo">非遗·节气</a>
+        <a href="index.html"><i class="fas fa-home"></i> 首页</a>
+        <a href="about.html"><i class="fas fa-book"></i> 节气介绍</a>
+        <a href="culture.html"><i class="fas fa-leaf"></i> 节气内容</a>
+        <a href="inheritor.html"><i class="fas fa-users"></i> 文化传承</a>
+        <a href="contact.html"><i class="fas fa-phone"></i> 联系我们</a>
+    </div>
+</nav>
+
+<div class="breadcrumb">
+    <a href="index.html">首页</a> / 文化传承
+</div>
+
+<div class="container">
+    <h2>二十四节气文化传承与当代发展</h2>
+    <p>二十四节气历经数千年岁月洗礼，没有随着时代变迁淡出大众视野，反而不断适配现代社会发展节奏，成为代代延续、生生不息的活态传统文化。这份古老的时间智慧，早已深深烙印在中华民族文化基因之中。</p>
+    <p>在校园教育层面，节气知识被纳入中小学课本教材，通过课堂讲解、节气手工、民俗实践活动，让青少年从小认知节气内涵，了解先祖生活智慧，树立文化自信与传承意识。</p>
+    <p>在民间生活当中，各地依旧保留节气食俗、祭祀庆典、踏青游玩等传统习惯，百姓依照节气调整生活作息、饮食搭配，古老文化依旧服务现代日常起居。</p>
+    <p>新媒体时代，短视频、图文科普、节气文创产品、主题文旅活动不断涌现，以年轻化、趣味化的形式重新诠释节气文化，吸引大批年轻人关注喜爱。</p>
+    <p>传承二十四节气非遗文化，不仅是守护一段历史、一套历法，更是延续华夏民族的精神根脉，让古老智慧在现代社会焕发全新活力，长久流传惠及后世。</p>
+
+    <h3>传承发展重要意义</h3>
+    <p>1. 历史意义：留存古代天文、农业、民俗发展痕迹，完整记载华夏文明演变历程。</p>
+    <p>2. 教育意义：帮助后人敬畏自然、尊重规律，培养热爱传统文化的民族情怀。</p>
+    <p>3. 实用意义：依旧可以参考用于农事规划、养生保健、气候预判，现实价值显著。</p>
+    <p>4. 交流意义：作为文化名片对外传播，增进中外文化交流，提升民族文化影响力。</p>
+</div>
+
+<button id="backToTop" onclick="backToTop()" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-info-circle"></i> 关于本站</h4>
+            <p>二十四节气非遗网站，专注传播中华优秀传统节气文化</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-users"></i> 小组成员</h4>
+            <p>组长：吴俊杰 | 成员：吴奇润 王洪 王昱</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-phone-alt"></i> 联系方式</h4>
+            <p>电话：15664981775 | 邮箱：3150728887@qq.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 二十四节气非遗网站 | 江阳城建职业学院</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+window.addEventListener('load', function() {
+    showToast("🌿 文化传承页面加载完成，感悟千年节气文脉");
+});
+</script>
+</body>
+</html>

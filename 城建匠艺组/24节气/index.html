@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二十四节气非遗网 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="toast"></div>
+<header>
+    <!-- 轮播容器 -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="images/spring.jpg" alt="春日背景">
+            <img src="images/summer.jpg" alt="夏日背景">
+            <img src="images/autumn.jpg" alt="秋日背景">
+            <img src="images/winter.jpg" alt="冬日背景">
+        </div>
+        <!-- 半透明遮罩，让文字更清晰 -->
+        <div class="carousel-overlay"></div>
+    </div>
+
+    <!-- 文字和按钮，叠加在轮播图上 -->
+    <div class="header-content">
+        <h1><i class="fas fa-calendar-alt"></i> 二十四节气非遗文化</h1>
+        <p>世界级非物质文化遗产 · 中国古人的时间智慧</p>
+        <div class="theme-box">
+            <button class="theme-btn" onclick="setTheme('theme-spring')">春日</button>
+            <button class="theme-btn" onclick="setTheme('theme-summer')">夏日</button>
+            <button class="theme-btn" onclick="setTheme('theme-autumn')">秋日</button>
+            <button class="theme-btn" onclick="setTheme('theme-winter')">冬日</button>
+            <button class="theme-btn" onclick="setTheme('theme-dark')">暗夜</button>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-container">
+        <a href="#" class="nav-logo">非遗·节气</a>
+        <a href="index.html"><i class="fas fa-home"></i> 首页</a>
+        <a href="about.html"><i class="fas fa-book"></i> 节气介绍</a>
+        <a href="culture.html"><i class="fas fa-leaf"></i> 节气内容</a>
+        <a href="inheritor.html"><i class="fas fa-users"></i> 文化传承</a>
+        <a href="contact.html"><i class="fas fa-phone"></i> 联系我们</a>
+    </div>
+</nav>
+
+<div class="breadcrumb">
+    <a href="index.html">首页</a> / 非遗概况
+</div>
+
+<div class="container">
+    <div class="current-solar-term">
+        <h3><i class="fas fa-sun"></i> 当前节气：<span id="currentTerm">加载中...</span></h3>
+    </div>
+
+    <h2>二十四节气非遗概况</h2>
+    <p>二十四节气源自我国上古农耕文明体系，是先祖历经数千年观测天象、气候、物候变化总结而成的自然规律知识体系。古人依靠肉眼观测日月星辰运转，划分四季寒暑，以此指导日常生产劳作与生活起居。</p>
+    <p>早在春秋战国时期，先民就运用土圭测影方式判定二分二至，奠定节气基础框架。秦汉时期历法逐步完善，完整的二十四节气正式定型，全面融入民间生活、农业耕种与民俗礼仪之中。</p>
+    <p>2016年11月30日，二十四节气正式列入联合国教科文组织人类非物质文化遗产代表作名录，不仅是华夏民族独有的文化瑰宝，更是全人类共享的天文气象智慧财富。</p>
+    <p>时至今日，节气依旧深刻影响饮食养生、节庆习俗、农事生产、诗词文学等方方面面，代代相传生生不息，承载着中华民族敬畏自然、顺应天时的传统理念。</p>
+
+    <div class="img-box">
+        <img src="images/spring.jpg" alt="春" title="春季：万物复苏">
+        <img src="images/summer.jpg" alt="夏" title="夏季：万物生长">
+        <img src="images/autumn.jpg" alt="秋" title="秋季：硕果累累">
+        <img src="images/winter.jpg" alt="冬" title="冬季：休养生息">
+    </div>
+
+    <div class="feature-cards">
+        <div class="card">
+            <i class="fas fa-seedling card-icon"></i>
+            <h3>农耕指南</h3>
+            <p>顺应天时规律开展田间劳作，合理播种耕耘，保障四季五谷丰收稳产</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-utensils card-icon"></i>
+            <h3>饮食智慧</h3>
+            <p>依据时节变化搭配食材膳食，顺应身体节律，科学调养身心健康状态</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-drum card-icon"></i>
+            <h3>民俗文化</h3>
+            <p>衍生祭祀、踏青、食俗等多样民俗，沉淀底蕴丰厚的华夏地域文化</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-globe-asia card-icon"></i>
+            <h3>世界遗产</h3>
+            <p>享誉海内外文明领域，彰显古代天文成就，成为世界级文化名片</p>
+        </div>
+    </div>
+
+    <h3>中华经典非遗项目拓展</h3>
+    <p>除二十四节气外，我国拥有数量庞大、种类丰富的非物质文化遗产，涵盖技艺、戏曲、民俗、音乐、体育、医药六大类别，共同构筑中华文化根基。</p>
+    <ul class="heritage-list">
+        <li><i class="fas fa-scissors"></i> 传统技艺：剪纸、刺绣、榫卯结构、古法制茶、手工制瓷</li>
+        <li><i class="fas fa-masks-theater"></i> 传统戏剧：京剧、昆曲、皮影戏、各类地方特色戏曲</li>
+        <li><i class="fas fa-star"></i> 民俗节庆：春节、端午、中秋、重阳等传统佳节礼仪</li>
+        <li><i class="fas fa-music"></i> 传统音乐：古琴、古筝、二胡、唢呐等经典民族器乐</li>
+        <li><i class="fas fa-running"></i> 传统体育：中华武术、舞龙舞狮、传统棋类博弈</li>
+        <li><i class="fas fa-leaf-medical"></i> 传统医药：中医针灸、经络理疗、古法中药炮制</li>
+    </ul>
+
+    <a href="about.html#more" class="btn">
+        <i class="fas fa-arrow-right"></i> 深入了解节气知识
+    </a>
+</div>
+
+<button id="backToTop" onclick="backToTop()" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-info-circle"></i> 关于本站</h4>
+            <p>二十四节气非遗网站，专注传播中华优秀传统节气文化</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-users"></i> 小组成员</h4>
+            <p>组长：吴俊杰 | 成员：吴奇润 王洪 王昱</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-phone-alt"></i> 联系方式</h4>
+            <p>电话：15664981775 | 邮箱：3150728887@qq.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 二十四节气非遗网站 | 江阳城建职业学院</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+window.addEventListener('load', function() {
+    showToast("🎉 欢迎进入二十四节气非遗首页，祝您浏览愉快");
+    getCurrentSolarTerm();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>节气内容 - 二十四节气非遗网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="toast"></div>
+<header>
+    <!-- 轮播容器 -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="images/spring.jpg" alt="春日背景">
+            <img src="images/summer.jpg" alt="夏日背景">
+            <img src="images/autumn.jpg" alt="秋日背景">
+            <img src="images/winter.jpg" alt="冬日背景">
+        </div>
+        <!-- 半透明遮罩，让文字更清晰 -->
+        <div class="carousel-overlay"></div>
+    </div>
+
+    <!-- 文字和按钮，叠加在轮播图上 -->
+    <div class="header-content">
+        <h1><i class="fas fa-calendar-alt"></i> 二十四节气非遗文化</h1>
+        <p>世界级非物质文化遗产 · 中国古人的时间智慧</p>
+        <div class="theme-box">
+            <button class="theme-btn" onclick="setTheme('theme-spring')">春日</button>
+            <button class="theme-btn" onclick="setTheme('theme-summer')">夏日</button>
+            <button class="theme-btn" onclick="setTheme('theme-autumn')">秋日</button>
+            <button class="theme-btn" onclick="setTheme('theme-winter')">冬日</button>
+            <button class="theme-btn" onclick="setTheme('theme-dark')">暗夜</button>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-container">
+        <a href="#" class="nav-logo">非遗·节气</a>
+        <a href="index.html"><i class="fas fa-home"></i> 首页</a>
+        <a href="about.html"><i class="fas fa-book"></i> 节气介绍</a>
+        <a href="culture.html"><i class="fas fa-leaf"></i> 节气内容</a>
+        <a href="inheritor.html"><i class="fas fa-users"></i> 文化传承</a>
+        <a href="contact.html"><i class="fas fa-phone"></i> 联系我们</a>
+    </div>
+</nav>
+
+<div class="breadcrumb">
+    <a href="index.html">首页</a> / <a href="culture.html">节气内容</a> / 完整列表
+</div>
+
+<div class="container">
+    <h2>二十四节气完整详细图鉴</h2>
+    <p class="intro">二十四节气依照春夏秋冬四季有序排布，精准对应天体运行轨迹与自然万物变化，是我国古代天文气象领域极具代表性的智慧成果。</p>
+
+    <div class="search-box">
+        <input type="text" id="termSearch" placeholder="输入节气名称查询（如：立春、冬至）">
+        <button class="btn search-btn" onclick="searchTerm()">
+            <i class="fas fa-search"></i> 快速查询
+        </button>
+    </div>
+
+    <!-- 春季 -->
+    <div class="season-section" id="spring">
+        <h3><i class="fas fa-seedling"></i> 春季 <span class="season-desc">立春至立夏，万物复苏生发</span></h3>
+        <div class="terms-grid">
+            <div class="term-card">
+                <h4>立春 <small>2月3-5日</small></h4>
+                <p class="term-desc">春季正式开端，大地解封回暖，天地阳气逐步回升</p>
+                <p><strong>民俗习俗：</strong>咬春尝鲜、鞭打春牛、登门迎春祈福</p>
+                <p><strong>农事要点：</strong>田地松土整地、施加底肥，做好春耕前期筹备</p>
+                <p><strong>经典诗词：</strong>律回岁晚冰霜少，春到人间草木知</p>
+            </div>
+            <div class="term-card">
+                <h4>雨水 <small>2月18-20日</small></h4>
+                <p class="term-desc">气温稳步回升，雨雪天气增多，滋养大地万物</p>
+                <p><strong>民俗习俗：</strong>女儿回娘家、长辈祝寿、拉保保祈安康</p>
+                <p><strong>农事要点：</strong>田间苗木养护，提前预防春季病虫害</p>
+                <p><strong>经典诗词：</strong>天街小雨润如酥，草色遥看近却无</p>
+            </div>
+            <div class="term-card">
+                <h4>惊蛰 <small>3月5-7日</small></h4>
+                <p class="term-desc">春雷震响惊醒蛰伏虫兽，自然界彻底恢复生机</p>
+                <p><strong>民俗习俗：</strong>春日吃梨润燥、祭祀白虎祛除灾祸</p>
+                <p><strong>农事要点：</strong>山地播种造林，全面开启春季农忙劳作</p>
+                <p><strong>经典诗词：</strong>微雨众卉新，一雷惊蛰始</p>
+            </div>
+            <div class="term-card">
+                <h4>春分 <small>3月20-22日</small></h4>
+                <p class="term-desc">昼夜时长均分，气候温润舒适，风光秀丽怡人</p>
+                <p><strong>民俗习俗：</strong>竖蛋趣味游戏、郊外放风筝、祭拜太阳神</p>
+                <p><strong>农事要点：</strong>农作物定时灌溉，日常田间巡查管护</p>
+                <p><strong>经典诗词：</strong>春分雨脚落声微，柳岸斜风带客归</p>
+            </div>
+            <div class="term-card">
+                <h4>清明 <small>4月4-6日</small></h4>
+                <p class="term-desc">天气清朗空气洁净，草木繁茂葱郁，兼具祭祖与踏青意义</p>
+                <p><strong>民俗习俗：</strong>扫墓缅怀先祖、郊外春游踏青、食用青团点心</p>
+                <p><strong>农事要点：</strong>瓜果蔬菜播种、春茶采摘制作加工</p>
+                <p><strong>经典诗词：</strong>清明时节雨纷纷，路上行人欲断魂</p>
+            </div>
+            <div class="term-card">
+                <h4>谷雨 <small>4月19-21日</small></h4>
+                <p class="term-desc">降雨充沛滋养沃土，各类谷物蓬勃生长长势旺盛</p>
+                <p><strong>民俗习俗：</strong>春日赏花观景、品鉴鲜香谷雨新茶</p>
+                <p><strong>农事要点：</strong>水稻插秧定植、杂粮作物栽种培育</p>
+                <p><strong>经典诗词：</strong>谷雨如丝复似尘，煮瓶浮蜡正尝新</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 夏季 -->
+    <div class="season-section" id="summer">
+        <h3><i class="fas fa-sun"></i> 夏季 <span class="season-desc">立夏至立秋，万物繁茂生长</span></h3>
+        <div class="terms-grid">
+            <div class="term-card">
+                <h4>立夏 <small>5月5-7日</small></h4>
+                <p class="term-desc">夏季正式开启，气温显著升高，农作物进入快速生长期</p>
+                <p><strong>民俗习俗：</strong>尝新尝鲜、称人祈福、迎夏仪式祭神明</p>
+                <p><strong>农事要点：</strong>田间杂草清除、作物追肥管理，做好防涝准备</p>
+                <p><strong>经典诗词：</strong>立夏秤人轻重数，秤悬梁上笑喧闺</p>
+            </div>
+            <div class="term-card">
+                <h4>小满 <small>5月20-22日</small></h4>
+                <p class="term-desc">夏熟作物籽粒开始饱满，尚未完全成熟，雨水愈发充沛</p>
+                <p><strong>民俗习俗：</strong>祭车神祈丰收、蚕神诞辰祭祀、食苦菜尝新味</p>
+                <p><strong>农事要点：</strong>水稻田间管水、麦田病虫害防治</p>
+                <p><strong>经典诗词：</strong>小满田塍寻草药，农闲莫问动三车</p>
+            </div>
+            <div class="term-card">
+                <h4>芒种 <small>6月5-7日</small></h4>
+                <p class="term-desc">有芒作物成熟收割，晚稻播种繁忙，农忙进入高峰期</p>
+                <p><strong>民俗习俗：</strong>送花神饯别、安苗祭祀、煮青梅消暑解渴</p>
+                <p><strong>农事要点：</strong>抢收小麦油菜、抢种水稻玉米，农时不等人</p>
+                <p><strong>经典诗词：</strong>时雨及芒种，四野皆插秧</p>
+            </div>
+            <div class="term-card">
+                <h4>夏至 <small>6月21-22日</small></h4>
+                <p class="term-desc">北半球白昼最长夜晚最短，阳气达顶峰，随后阴气渐生</p>
+                <p><strong>民俗习俗：</strong>祭神祀祖祈福、吃夏至面尝新、消夏避伏纳凉</p>
+                <p><strong>农事要点：</strong>夏季田间除草、灌溉降温，防范高温热害</p>
+                <p><strong>经典诗词：</strong>昼晷已云极，宵漏自此长</p>
+            </div>
+            <div class="term-card">
+                <h4>小暑 <small>7月6-8日</small></h4>
+                <p class="term-desc">天气开始炎热，尚未到极致，雷阵雨天气频繁出现</p>
+                <p><strong>民俗习俗：</strong>食新尝新米、吃藕消暑、晒伏晒衣防霉</p>
+                <p><strong>农事要点：</strong>抗旱防涝并重、果树病虫害综合防治</p>
+                <p><strong>经典诗词：</strong>小暑不足畏，深居如退藏</p>
+            </div>
+            <div class="term-card">
+                <h4>大暑 <small>7月22-24日</small></h4>
+                <p class="term-desc">一年中最热时段，高温高湿，农作物生长速度达峰值</p>
+                <p><strong>民俗习俗：</strong>饮伏茶解暑、吃仙草清热、烧伏香祈福消灾</p>
+                <p><strong>农事要点：</strong>加强水稻田间管理、防范台风暴雨灾害</p>
+                <p><strong>经典诗词：</strong>大暑热难当，知了叫不停</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 秋季 -->
+    <div class="season-section" id="autumn">
+        <h3><i class="fas fa-leaf"></i> 秋季 <span class="season-desc">立秋至立冬，万物成熟收获</span></h3>
+        <div class="terms-grid">
+            <div class="term-card">
+                <h4>立秋 <small>8月7-9日</small></h4>
+                <p class="term-desc">秋季正式来临，气温逐渐下降，暑气慢慢消散</p>
+                <p><strong>民俗习俗：</strong>贴秋膘进补、啃秋食瓜、晒秋晒丰收</p>
+                <p><strong>农事要点：</strong>棉花整枝打顶、玉米灌浆期管护</p>
+                <p><strong>经典诗词：</strong>睡起秋声无觅处，满阶梧桐月明中</p>
+            </div>
+            <div class="term-card">
+                <h4>处暑 <small>8月22-24日</small></h4>
+                <p class="term-desc">暑气彻底结束，天气转凉，昼夜温差开始增大</p>
+                <p><strong>民俗习俗：</strong>放河灯悼逝者、开渔节捕鱼、吃鸭子滋阴润燥</p>
+                <p><strong>农事要点：</strong>晚稻施肥促长、果园果实套袋防护</p>
+                <p><strong>经典诗词：</strong>处暑无三日，新凉直万金</p>
+            </div>
+            <div class="term-card">
+                <h4>白露 <small>9月7-9日</small></h4>
+                <p class="term-desc">清晨地面水汽凝结成白露，天气转凉，需添衣保暖</p>
+                <p><strong>民俗习俗：</strong>饮白露茶品茗、吃龙眼补身、祭禹王保平安</p>
+                <p><strong>农事要点：</strong>秋收作物成熟采收、麦田整地备种</p>
+                <p><strong>经典诗词：</strong>白露沾野草，时节忽复易</p>
+            </div>
+            <div class="term-card">
+                <h4>秋分 <small>9月22-24日</small></h4>
+                <p class="term-desc">昼夜再次均分，气温降至舒适区间，秋收秋种繁忙</p>
+                <p><strong>民俗习俗：</strong>秋分祭月、竖蛋祈福、农民丰收节庆丰收</p>
+                <p><strong>农事要点：</strong>秋收秋种同步推进、油菜播种育苗</p>
+                <p><strong>经典诗词：</strong>秋分客尚在，竹露夕微微</p>
+            </div>
+            <div class="term-card">
+                <h4>寒露 <small>10月8-9日</small></h4>
+                <p class="term-desc">气温更低，露水带寒，北方开始出现初霜天气</p>
+                <p><strong>民俗习俗：</strong>登高赏菊、饮菊花酒、吃芝麻防燥</p>
+                <p><strong>农事要点：</strong>冬小麦播种收尾、果树秋施基肥</p>
+                <p><strong>经典诗词：</strong>寒露惊秋晚，朝看菊渐黄</p>
+            </div>
+            <div class="term-card">
+                <h4>霜降 <small>10月23-24日</small></h4>
+                <p class="term-desc">早晚气温骤降，水汽凝结成霜，农作物需防霜冻</p>
+                <p><strong>民俗习俗：</strong>赏红叶美景、吃柿子御寒、扫墓祭祖送寒衣</p>
+                <p><strong>农事要点：</strong>蔬菜大棚搭建、秋菜采收储存</p>
+                <p><strong>经典诗词：</strong>霜降碧天静，秋事促西风</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 冬季 -->
+    <div class="season-section" id="winter">
+        <h3><i class="fas fa-snowflake"></i> 冬季 <span class="season-desc">立冬至立春，万物休养收藏</span></h3>
+        <div class="terms-grid">
+            <div class="term-card">
+                <h4>立冬 <small>11月7-8日</small></h4>
+                <p class="term-desc">冬季正式开启，气温大幅下降，万物进入休养状态</p>
+                <p><strong>民俗习俗：</strong>立冬补冬、吃饺子迎冬、祭祖祀天祈福</p>
+                <p><strong>农事要点：</strong>农田冬耕松土、作物秸秆还田、牲畜防寒保暖</p>
+                <p><strong>经典诗词：</strong>立冬犹十日，衣亦未装绵</p>
+            </div>
+            <div class="term-card">
+                <h4>小雪 <small>11月22-23日</small></h4>
+                <p class="term-desc">气温降至0℃以下，开始出现降雪，但雪量较小</p>
+                <p><strong>民俗习俗：</strong>腌腊肉储备、吃糍粑暖身、晒鱼干存食</p>
+                <p><strong>农事要点：</strong>麦田镇压保墒、果树修剪整形</p>
+                <p><strong>经典诗词：</strong>小雪已晴芦叶暗，长波乍急鹤声嘶</p>
+            </div>
+            <div class="term-card">
+                <h4>大雪 <small>12月6-8日</small></h4>
+                <p class="term-desc">雪量增大，积雪覆盖大地，瑞雪兆丰年之意</p>
+                <p><strong>民俗习俗：</strong>赏雪景玩雪、腌咸货备冬、喝红薯粥暖身</p>
+                <p><strong>农事要点：</strong>大棚蔬菜防寒、牲畜补饲增膘</p>
+                <p><strong>经典诗词：</strong>大雪江南见未曾，今年方始是严凝</p>
+            </div>
+            <div class="term-card">
+                <h4>冬至 <small>12月21-23日</small></h4>
+                <p class="term-desc">北半球白昼最短夜晚最长，阴极之至，阳气始生</p>
+                <p><strong>民俗习俗：</strong>北方吃饺子、南方吃汤圆、祭祖拜神祈福</p>
+                <p><strong>农事要点：</strong>冬季农田管理、果树防冻保护</p>
+                <p><strong>经典诗词：</strong>天时人事日相催，冬至阳生春又来</p>
+            </div>
+            <div class="term-card">
+                <h4>小寒 <small>1月5-7日</small></h4>
+                <p class="term-desc">天气寒冷但尚未到极致，寒潮天气频繁来袭</p>
+                <p><strong>民俗习俗：</strong>吃腊八粥、泡腊八蒜、写春联迎新年</p>
+                <p><strong>农事要点：</strong>加强作物防寒、水利设施检修</p>
+                <p><strong>经典诗词：</strong>小寒连大吕，欢鹊垒新巢</p>
+            </div>
+            <div class="term-card">
+                <h4>大寒 <small>1月20-21日</small></h4>
+                <p class="term-desc">一年中最冷时段，天寒地冻，准备迎接春节</p>
+                <p><strong>民俗习俗：</strong>扫尘迎年、祭灶祈福、尾牙祭酬谢神明</p>
+                <p><strong>农事要点：</strong>越冬作物管护、春节前农资储备</p>
+                <p><strong>经典诗词：</strong>大寒已过腊来时，万物那逃出入机</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<button id="backToTop" onclick="backToTop()" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-info-circle"></i> 关于本站</h4>
+            <p>二十四节气非遗网站，专注传播中华优秀传统节气文化</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-users"></i> 小组成员</h4>
+            <p>组长：吴俊杰 | 成员：吴奇润 王洪 王昱</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-phone-alt"></i> 联系方式</h4>
+            <p>电话：15664981775 | 邮箱：3150728887@qq.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 二十四节气非遗网站 | 江阳城建职业学院</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+window.addEventListener('load', function() {
+    showToast("📚 节气图鉴页面已开启，可搜索查看详细节气信息");
+});
+</script>
+</body>
+</html>

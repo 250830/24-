@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 二十四节气非遗网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 手机号输入框聚焦红色边框，强制生效 */
+        #msg-phone:focus {
+            border: 2px solid #ff0000 !important;
+            outline: none !important;
+            box-shadow: 0 0 0 2px rgba(255,0,0,0.25) !important;
+        }
+        #msg-phone {
+            width: 100% !important;
+            max-width: 400px !important;
+        }
+        .error {
+            display: block !important;
+            color: #ff0000;
+            font-size: 0.9em;
+            margin: 5px 0 15px 0;
+        }
+        /* 表单布局优化 */
+        .msg-form .form-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+        .msg-form .form-col {
+            flex: 1;
+            min-width: 250px;
+        }
+        /* 体验非遗选项紧凑布局 */
+        .exp-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 8px;
+        }
+        .exp-options label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            margin: 0;
+        }
+        /* 留言框宽度适配 */
+        #msg-content {
+            width: 100%;
+            min-height: 120px;
+            resize: vertical;
+        }
+        /* 姓名输入框基础样式 */
+        #msg-name {
+            width: 100% !important;
+            max-width: 400px !important;
+        }
+    </style>
+</head>
+<body>
+<div class="toast"></div>
+
+<header>
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="images/spring.jpg" alt="春日背景">
+            <img src="images/summer.jpg" alt="夏日背景">
+            <img src="images/autumn.jpg" alt="秋日背景">
+            <img src="images/winter.jpg" alt="冬日背景">
+        </div>
+        <div class="carousel-overlay"></div>
+    </div>
+    <div class="header-content">
+        <h1><i class="fas fa-calendar-alt"></i> 二十四节气非遗文化</h1>
+        <p>世界级非物质文化遗产 · 中国古人的时间智慧</p>
+        <div class="theme-box">
+            <button class="theme-btn" onclick="setTheme('theme-spring')">春日</button>
+            <button class="theme-btn" onclick="setTheme('theme-summer')">夏日</button>
+            <button class="theme-btn" onclick="setTheme('theme-autumn')">秋日</button>
+            <button class="theme-btn" onclick="setTheme('theme-winter')">冬日</button>
+            <button class="theme-btn" onclick="setTheme('theme-dark')">暗夜</button>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-container">
+        <a href="#" class="nav-logo">非遗·节气</a>
+        <a href="index.html"><i class="fas fa-home"></i> 首页</a>
+        <a href="about.html"><i class="fas fa-book"></i> 节气介绍</a>
+        <a href="culture.html"><i class="fas fa-leaf"></i> 节气内容</a>
+        <a href="inheritor.html"><i class="fas fa-users"></i> 文化传承</a>
+        <a href="contact.html"><i class="fas fa-phone"></i> 联系我们</a>
+    </div>
+</nav>
+
+<div class="breadcrumb">
+    <a href="index.html">首页</a> / 联系留言
+</div>
+
+<div class="container">
+    <h2>留言反馈与联系方式</h2>
+    <p>欢迎留下你的看法、建议与疑问，我们会认真查看每一条留言，及时进行回复沟通。</p>
+
+    <form class="msg-form" onsubmit="return submitMessage()">
+        <h4>在线留言</h4>
+
+        <!-- 姓名（新增，在手机号上方） -->
+        <div class="form-col">
+            <label>姓名</label>
+            <input type="text" id="msg-name" placeholder="请输入您的姓名">
+        </div>
+
+        <!-- 手机号码（只能输入数字，限制11位） -->
+        <div class="form-col">
+            <label>手机号码</label>
+            <input 
+                type="tel" 
+                id="msg-phone" 
+                placeholder="请输入11位联系手机号"
+                maxlength="11"
+                oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+            >
+            <div class="error" id="msg-phoneErr"></div>
+        </div>
+
+        <!-- 体验非遗选项（紧凑布局） -->
+        <div class="form-col">
+            <label>体验非遗（可选）</label>
+            <div class="exp-options">
+                <label><input type="radio" name="exp" value="手工"> 节气手工制作</label>
+                <label><input type="radio" name="exp" value="讲座"> 节气文化讲座</label>
+                <label><input type="radio" name="exp" value="研学"> 节气研学活动</label>
+                <label><input type="radio" name="exp" value="其他"> 其他体验形式</label>
+            </div>
+        </div>
+
+        <!-- 期望体验时间 + 留言内容（留言框在左边） -->
+        <div class="form-row">
+            <div class="form-col">
+                <label>期望体验时间</label>
+                <input type="date" id="exp-time">
+            </div>
+            <div class="form-col">
+                <label>留言内容</label>
+                <textarea id="msg-content" placeholder="写下你的想法、建议或咨询问题"></textarea>
+            </div>
+        </div>
+
+        <button type="submit" class="btn">
+            <i class="fas fa-paper-plane"></i> 提交留言
+        </button>
+    </form>
+
+    <h3><i class="fas fa-address-card"></i> 团队联系方式</h3>
+    <p><strong>联系电话：</strong>15664981775</p>
+    <p><strong>电子邮箱：</strong>3150728887@qq.com</p>
+    <p><strong>团队地址：</strong>江阳城建职业学院</p>
+</div>
+
+<button id="backToTop" onclick="backToTop()" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-info-circle"></i> 关于本站</h4>
+            <p>二十四节气非遗网站，专注传播中华优秀传统节气文化</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-users"></i> 小组成员</h4>
+            <p>组长：吴俊杰 | 成员：吴奇润 王洪 王昱</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-phone-alt"></i> 联系方式</h4>
+            <p>电话：15664981775 | 邮箱：3150728887@qq.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 二十四节气非遗网站 | 江阳城建职业学院</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+window.addEventListener('load', function () {
+    showToast("📞 联系页面加载成功，欢迎留言反馈");
+});
+
+function submitMessage() {
+    const name = document.getElementById('msg-name').value.trim();
+    const phone = document.getElementById('msg-phone').value.trim();
+    const err = document.getElementById('msg-phoneErr');
+    const reg = /^1[3-9]\d{9}$/;
+
+    err.textContent = '';
+
+    // 手机号验证
+    if (!phone) {
+        err.textContent = '请输入手机号码';
+        return false;
+    }
+    if (!reg.test(phone)) {
+        err.textContent = '请输入有效的11位手机号码';
+        return false;
+    }
+
+    showToast("✅ 留言提交成功，我们会尽快联系你！");
+    document.querySelector('.msg-form').reset();
+    return false;
+}
+
+function showToast(msg) {
+    const t = document.querySelector('.toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+function backToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function setTheme(theme) {
+    document.documentElement.className = theme;
+    showToast("已切换主题");
+}
+</script>
+</body>
+</html>

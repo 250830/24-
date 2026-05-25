@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>节气介绍 - 二十四节气非遗网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="toast"></div>
+<header>
+    <!-- 轮播容器 -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="images/spring.jpg" alt="春日背景">
+            <img src="images/summer.jpg" alt="夏日背景">
+            <img src="images/autumn.jpg" alt="秋日背景">
+            <img src="images/winter.jpg" alt="冬日背景">
+        </div>
+        <!-- 半透明遮罩，让文字更清晰 -->
+        <div class="carousel-overlay"></div>
+    </div>
+
+    <!-- 文字和按钮，叠加在轮播图上 -->
+    <div class="header-content">
+        <h1><i class="fas fa-calendar-alt"></i> 二十四节气非遗文化</h1>
+        <p>世界级非物质文化遗产 · 中国古人的时间智慧</p>
+        <div class="theme-box">
+            <button class="theme-btn" onclick="setTheme('theme-spring')">春日</button>
+            <button class="theme-btn" onclick="setTheme('theme-summer')">夏日</button>
+            <button class="theme-btn" onclick="setTheme('theme-autumn')">秋日</button>
+            <button class="theme-btn" onclick="setTheme('theme-winter')">冬日</button>
+            <button class="theme-btn" onclick="setTheme('theme-dark')">暗夜</button>
+        </div>
+    </div>
+</header>
+<nav>
+    <div class="nav-container">
+        <a href="#" class="nav-logo">非遗·节气</a>
+        <a href="index.html"><i class="fas fa-home"></i> 首页</a>
+        <a href="about.html"><i class="fas fa-book"></i> 节气介绍</a>
+        <a href="culture.html"><i class="fas fa-leaf"></i> 节气内容</a>
+        <a href="inheritor.html"><i class="fas fa-users"></i> 文化传承</a>
+        <a href="contact.html"><i class="fas fa-phone"></i> 联系我们</a>
+    </div>
+</nav>
+
+<div class="breadcrumb">
+    <a href="index.html">首页</a> / 节气介绍
+</div>
+
+<div class="container">
+    <h2>二十四节气起源划分与原理</h2>
+    <p>二十四节气按照太阳在黄道上运行的位置进行精准划分，将地球绕太阳公转一周的时间均分二十四段，每一段对应一个专属节气，完整覆盖一整年四季时光变化。</p>
+    <p>全年划分为春夏秋冬四大季节，每个季节均匀分配六个节气，精准对应自然界气温升降、降水变化、花草树木生长凋零、动物蛰伏迁徙等各类物候特征。</p>
+    <p>古代劳动人民依靠这套时间体系，合理规划春耕、夏耘、秋收、冬藏整套农事流程，顺应自然规律开展生产，历经数千年实践验证，依旧具备极高实用参考价值。</p>
+    <p>节气文化不断融合地域风俗、饮食养生、诗词创作、祭祀庆典等内容，从单纯的计时方式，逐步演变为内涵丰厚的民俗文化体系，深深融入百姓日常衣食住行之中。</p>
+
+    <h3>经典节气记忆口诀</h3>
+    <p>春雨惊春清谷天，夏满芒夏暑相连。</p>
+    <p>秋处露秋寒霜降，冬雪雪冬小大寒。</p>
+    <p>每月两节不变更，最多相差一两天。上半年来六廿一，下半年是八廿三。</p>
+
+    <h3>节气四大核心价值作用</h3>
+    <p>1. 农事实用价值：精准指导农作物播种、灌溉、收割与田间管护，规避气候灾害，保障农业生产稳定发展。</p>
+    <p>2. 日常养生价值：依据节气冷暖干湿调整穿衣作息、膳食搭配，贴合人体自然代谢规律，减少季节疾病侵扰。</p>
+    <p>3. 人文文化价值：催生出海量节气诗词、传统习俗、节日礼仪，成为区分华夏文化特色的重要标识符号。</p>
+    <p>4. 国际文化价值：代表我国古代顶尖天文、气象、历法研究水平，向世界展现东方古老自然哲学与生存智慧。</p>
+</div>
+
+<button id="backToTop" onclick="backToTop()" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-info-circle"></i> 关于本站</h4>
+            <p>二十四节气非遗网站，专注传播中华优秀传统节气文化</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-users"></i> 小组成员</h4>
+            <p>组长：吴俊杰 | 成员：吴奇润 王洪 王昱</p>
+        </div>
+        <div class="footer-section">
+            <h4><i class="fas fa-phone-alt"></i> 联系方式</h4>
+            <p>电话：15664981775 | 邮箱：3150728887@qq.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 二十四节气非遗网站 | 江阳城建职业学院</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+window.addEventListener('load', function() {
+    showToast("📖 节气知识页面加载完毕，尽情阅览文化知识");
+});
+</script>
+</body>
+</html>
